@@ -13,6 +13,7 @@ Most client work is private. The repositories below are my own tools, extracted 
 - [agent-recall-layer](https://github.com/baobaodawang-creater/agent-recall-layer): local verbatim archive of AI coding-agent sessions, plus a hook that recalls old conversations by rare names. No network calls.
 - [agent-memory-mirror](https://github.com/baobaodawang-creater/agent-memory-mirror): filtered, audited mirror of local agent memory into a private Git repository. Rejects the whole batch on any finding.
 - [miniprogram-delivery-kit](https://github.com/baobaodawang-creater/miniprogram-delivery-kit): command-line delivery pipeline for WeChat mini-programs. Entry gate, preview and upload, smoke tests, layered delivery status.
+- [character-pipeline-tools](https://github.com/baobaodawang-creater/character-pipeline-tools): offline 3D character rig math. Pose transforms, quaternion loop closure, motion-capture retargeting, binary mesh tooling.
 - [venue-screen-mockup](https://github.com/baobaodawang-creater/venue-screen-mockup): prototype that composites a design graphic onto the LED screen in a venue photo and scores the result locally.
 
 📫 leehaochen2731009@gmail.com
